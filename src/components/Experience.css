@@ -1,0 +1,140 @@
+.experience-section {
+  background: var(--bg-2);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.timeline-grid {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.timeline-sep {
+  background: var(--border-subtle);
+  align-self: stretch;
+}
+
+/* Column header */
+.tcol-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.tcol-icon {
+  color: var(--gold);
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+.tcol-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  color: var(--fg-2);
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 1px;
+  height: calc(100% - 6px);
+  background: var(--border-subtle);
+}
+
+.ti {
+  position: relative;
+  padding-left: 1.75rem;
+  padding-bottom: 2.5rem;
+}
+
+.ti:last-child { padding-bottom: 0; }
+
+.ti-dot {
+  position: absolute;
+  left: -5px;
+  top: 6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg-2);
+  border: 2px solid var(--gold);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.ti:hover .ti-dot {
+  background: var(--gold);
+  transform: scale(1.2);
+}
+
+.ti-period {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.75;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-display);
+}
+
+.ti-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--fg);
+  margin-bottom: 0.2rem;
+  line-height: 1.35;
+}
+
+.ti-org {
+  font-size: 0.8rem;
+  color: var(--fg-3);
+  margin-bottom: 0.9rem;
+  font-style: italic;
+}
+
+.ti-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-left: 0.1rem;
+}
+
+.ti-details li {
+  font-size: 0.82rem;
+  color: var(--fg-2);
+  line-height: 1.5;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.ti-details li::before {
+  content: '–';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  opacity: 0.5;
+}
+
+@media (max-width: 860px) {
+  .timeline-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .timeline-sep { display: none; }
+}
