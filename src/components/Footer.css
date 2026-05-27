@@ -7,12 +7,11 @@
 .footer-line {
   height: 1px;
   background: linear-gradient(90deg,
-    transparent 0%,
-    var(--border) 20%,
-    var(--gold) 50%,
-    var(--border) 80%,
-    transparent 100%
-  );
+      transparent 0%,
+      var(--border) 20%,
+      var(--gold) 50%,
+      var(--border) 80%,
+      transparent 100%);
 }
 
 .footer-inner {
@@ -38,7 +37,8 @@
 
 .footer-logo-dot {
   display: block;
-  width: 5px; height: 5px;
+  width: 5px;
+  height: 5px;
   border-radius: 50%;
   background: var(--gold);
   align-self: flex-end;
@@ -53,7 +53,9 @@
   color: var(--fg-3);
 }
 
-.footer-center { text-align: center; }
+.footer-center {
+  text-align: center;
+}
 
 .footer-copy {
   font-size: 0.78rem;
@@ -63,7 +65,7 @@
 
 .footer-decl {
   font-size: 0.7rem;
-  color: rgba(110,103,96,0.5);
+  color: rgba(110, 103, 96, 0.5);
   font-style: italic;
 }
 
@@ -92,10 +94,16 @@
 .btt-icon {
   transition: transform 0.3s var(--ease-spring);
 }
+
 .back-to-top:hover .btt-icon {
   transform: translateY(-3px);
 }
 
 @media (max-width: 600px) {
-  .footer-inner { flex-direction: column; text-align: center; align-items: center; gap: 1.5rem; }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
 }
